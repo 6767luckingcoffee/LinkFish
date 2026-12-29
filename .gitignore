@@ -5,8 +5,9 @@ __pycache__/
 .venv/
 venv/
 
-# PyInstaller
-build/
+# PyInstaller（build 目录里只放构建脚本，产物都在 dist/）
+build/*
+!build/build_windows.bat
 dist/
 *.spec
 
