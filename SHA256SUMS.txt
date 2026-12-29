@@ -1,6 +1,6 @@
-内网互传 / LinkFish v1.9.0  SHA256
+内网互传 / LinkFish v1.9.1  SHA256
 
-LinkFish_Windows_v1.9.0.zip  79918e9e0c9640868f26e5274301fdc41b7cbe8b7a5b13844487ff9bb79d7052  217969779 bytes
+LinkFish_Windows_v1.9.1.zip  362e69a2e56a8124e897cfc8b1966e89001588340ea08014a43ea3129d38fafe  218003843 bytes
 
 LinkFish_Android_v1.7.0.apk  f1ffb6e53efeb1d32257f09b4e6c60e706edbff15edee1647b60d52a049fbaef  33375 bytes
 
